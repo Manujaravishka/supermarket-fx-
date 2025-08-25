@@ -63,7 +63,6 @@ public class CustomerPageController implements Initializable {
 
     @Override
     public void initialize(URL location, ResourceBundle resources) {
-        // table column and tm class properties link
         colId.setCellValueFactory(new PropertyValueFactory<>("customerId"));
         colName.setCellValueFactory(new PropertyValueFactory<>("name"));
         colNic.setCellValueFactory(new PropertyValueFactory<>("nic"));
